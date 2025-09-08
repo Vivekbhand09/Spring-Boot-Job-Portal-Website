@@ -68,3 +68,62 @@ The platform allows **👨‍💼 Employers** to post jobs and manage applicants
 - 📱 **Responsive UI** – Mobile and desktop friendly  
 
 ---
+
+# Job Portal Application
+
+## 📌 Overview
+A Job Portal application that allows applicants to find jobs and employers to post jobs, manage applicants, and schedule interviews.
+
+---
+
+## 🖼️ Screenshots
+
+### 🔹 Landing Pages
+![Landing Page](screenshots/landingpage.png)
+![Landing Page - 2](screenshots/landingpage2.png)
+![Landing Page - 3](screenshots/landingpage3.png)
+
+---
+
+### 🔹 Authentication
+**Login**
+![Login Page](screenshots/login.png)
+
+**Register**
+![Register Page](screenshots/register.png)
+
+---
+
+### 🔹 Applicant Dashboard
+**Homepage**
+![Applicant Homepage](screenshots/homepage.png)
+
+**Find Jobs**
+![Find Jobs](screenshots/findjobs.png)
+
+**Job History**
+![Job History](screenshots/jobhistory.png)
+
+**Apply for Job**
+![Apply Job](screenshots/applyjob.png)
+
+---
+
+### 🔹 Employer Dashboard
+**Homepage**
+![Applicant Homepage](screenshots/homepage.png)
+
+**Find Talent**
+![Find Talent](screenshots/findtalent.png)
+
+**Post a Job**
+![Post Job](screenshots/postjob.png)
+
+**Posted Jobs**
+![Posted Jobs](screenshots/postedjob.png)
+
+**Job Applicants**
+![Job Applicants](screenshots/jobapplicants.png)
+
+**Interview Scheduled**
+![Interview Scheduled](screenshots/interviewsheduled.png)
