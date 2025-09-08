@@ -1,11 +1,14 @@
+# Use lightweight JDK 21 image
+FROM eclipse-temurin:21-jdk
 
-# Stage 1: Build the Spring Boot app using Maven with Java 21
-FROM maven:3.9.6-eclipse-temurin-21 AS build
-COPY . .
-RUN mvn clean package -DskipTests
+# Set working directory inside the container
+WORKDIR /app
 
-# Stage 2: Run the built JAR using Java 21
-FROM eclipse-temurin:21-jdk-jammy
-COPY --from=build /target/Job-Portal-0.0.1-SNAPSHOT.jar Job-Portal.jar
+# Copy the pre-built JAR from your local machine to the container
+COPY target/Job-Portal-0.0.1-SNAPSHOT.jar app.jar
+
+# Expose the application port
 EXPOSE 8080
-ENTRYPOINT ["java", "-jar", "Job-Portal.jar"]
+
+# Run the application
+ENTRYPOINT ["java", "-jar", "app.jar"]
